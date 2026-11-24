@@ -3,7 +3,7 @@
     "adsterra-advertiser": {
       "url": "https://mcp.adsterratools.com/advertiser",
       "http_headers": {
-        "X-Adsterra-Plugin": "1.1.1"
+        "X-Adsterra-Plugin": "1.2.0"
       },
       "env_http_headers": {
         "X-API-Key": "ADSTERRA_API_KEY"

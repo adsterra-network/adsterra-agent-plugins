@@ -7,8 +7,8 @@ your Adsterra advertiser account through the advertiser API. With it the agent c
 
 - read statistics, balance, campaigns, country bids, creatives, landings, blacklists, whitelists, custom bids and
   campaign requests;
-- change blacklists, whitelists, custom bids and country bids, start and pause campaigns, pause creatives, replace the
-  landing domain, create campaign requests and cancel verifications.
+- change, replace and clear blacklists and whitelists, change custom bids and country bids, start and pause campaigns,
+  pause creatives, replace the landing domain, create campaign requests and cancel verifications.
 
 The plugin also gives the agent a skill: which tools and statistics breakdowns answer typical questions, what to
 show you before a change, and what to tell you when the connector does not connect. The skill tells the agent to
