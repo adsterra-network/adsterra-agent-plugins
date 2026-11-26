@@ -7,13 +7,15 @@ your Adsterra advertiser account through the advertiser API. With it the agent c
 
 - read statistics, balance, campaigns, country bids, creatives, landings, blacklists, whitelists, custom bids and
   campaign requests;
-- change, replace and clear blacklists and whitelists, change custom bids and country bids, start and pause campaigns,
-  pause creatives, replace the landing domain, create campaign requests and cancel verifications.
+- edit the settings of Self-service CPM Popunder campaigns, change, replace and clear blacklists and whitelists,
+  change custom bids and country bids, start and pause campaigns and creatives, replace the landing domain, create
+  campaign requests and cancel verifications.
 
 The plugin also gives the agent a skill: which tools and statistics breakdowns answer typical questions, what to
 show you before a change, and what to tell you when the connector does not connect. The skill tells the agent to
-show what will change and to wait for your agreement before every change. Claude Code also asks for permission
-before each call that changes data.
+show what will change and to wait for your agreement before every change. In a scheduled or non-interactive run
+the agent makes no changes: it reports what it would change. Claude Code also asks for permission before each call
+that changes data.
 
 ## Create a token
 
